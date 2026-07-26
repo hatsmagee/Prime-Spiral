@@ -2,17 +2,35 @@
 
 A beautiful visualization of the **Ulam Spiral** (also known as the Prime Spiral), which reveals fascinating patterns in the distribution of prime numbers.
 
+## Phone web app: PRIMES
+
+Open [`web/index.html`](web/index.html) on your phone (or any browser) for an interactive Ulam spiral:
+
+- Watch primes light up as the spiral grows
+- Drag to pan, pinch to zoom, tap a cell to inspect the number
+- Replay and resize the grid from the on-screen controls
+- Light haptic feedback on primes when the phone supports Vibration API
+
+Serve it locally if you prefer a URL:
+
+```bash
+python -m http.server 8000 --directory web
+```
+
+Then open `http://localhost:8000` on your phone (same Wi‑Fi) or desktop.
+
 ## What is the Ulam Spiral?
 
 The Ulam Spiral is a graphical representation of prime numbers discovered by mathematician Stanislaw Ulam in 1963. By arranging positive integers in a spiral pattern starting from 1 at the center and highlighting prime numbers, interesting diagonal patterns emerge that reveal the non-random distribution of primes.
 
 ## Features
 
+- **Mobile web experience**: Touch-friendly interactive spiral in `web/`
 - **Animated visualization**: Watch the spiral build up in real-time
 - **Static image generation**: Create high-resolution images of the spiral
 - **Customizable size**: Generate spirals of any size
 - **Save animations**: Export animations as GIF files
-- **Clean visualization**: Prime numbers highlighted in bright green against a dark background
+- **Clean visualization**: Prime numbers highlighted against a dark background
 
 ## Installation
 
@@ -22,14 +40,18 @@ git clone https://github.com/hatsmagee/Prime-Spiral.git
 cd Prime-Spiral
 ```
 
-2. Install the required dependencies:
+2. Install the required dependencies (for the Python CLI):
 ```bash
 pip install -r requirements.txt
 ```
 
 ## Usage
 
-### Animated Spiral (Interactive)
+### Phone / browser (recommended)
+
+Open `web/index.html`, or serve the `web` folder (see above).
+
+### Animated Spiral (Python / desktop)
 
 Run the basic animation with default settings (50x50 grid):
 ```bash
